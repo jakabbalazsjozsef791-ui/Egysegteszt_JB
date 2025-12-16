@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Egysegteszt_JB", "Egysegteszt_JB\Egysegteszt_JB.csproj", "{95DCA499-C79E-479F-B51F-609C6C350E3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EgysegTeszt_JBb", "EgysegTeszt_JBb\EgysegTeszt_JBb.csproj", "{9D220BA5-7397-4512-B297-B19A1ED60781}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{95DCA499-C79E-479F-B51F-609C6C350E3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95DCA499-C79E-479F-B51F-609C6C350E3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95DCA499-C79E-479F-B51F-609C6C350E3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95DCA499-C79E-479F-B51F-609C6C350E3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D220BA5-7397-4512-B297-B19A1ED60781}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D220BA5-7397-4512-B297-B19A1ED60781}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D220BA5-7397-4512-B297-B19A1ED60781}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D220BA5-7397-4512-B297-B19A1ED60781}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C5700BE2-9F0A-4A8C-B93F-BDBCA45741FD}
+	EndGlobalSection
+EndGlobal
